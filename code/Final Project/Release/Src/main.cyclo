@@ -1,0 +1,6 @@
+../Drivers/STM32L4xx_HAL_Driver/Inc/stm32l4xx_ll_bus.h:563:22:LL_AHB2_GRP1_EnableClock	1
+../Src/main.c:851:13:StartDefaultTask	1
+../Src/main.c:196:6:SystemClock_Config	1
+../Src/main.c:106:5:main	1
+../Src/main.c:870:6:HAL_TIM_PeriodElapsedCallback	2
+../Src/main.c:887:6:Error_Handler	1

@@ -1,0 +1,3 @@
+../Src/I2CMem.c:49:5:memInit	1
+../Src/I2CMem.c:60:5:memRead	1
+../Src/I2CMem.c:79:5:memWrite	1

@@ -1,0 +1,3 @@
+../Src/I2CMem.c:50:5:memInit	8	static
+../Src/I2CMem.c:61:5:memRead	32	static
+../Src/I2CMem.c:80:5:memWrite	32	static

@@ -1,0 +1,4 @@
+../Src/I2CTestCase.c:28:5:testCase0	16	static
+../Src/I2CTestCase.c:56:5:testCase1	16	static
+../Src/I2CTestCase.c:80:5:testCase2	32	static
+../Src/I2CTestCase.c:119:5:testCase3	16	static
